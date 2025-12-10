@@ -1,0 +1,206 @@
+/* src/components/GameDashboard.css */
+.dashboard-root {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  color: #e5e7eb;
+  padding: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.dashboard-header p {
+  margin: 4px 0 0 0;
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.96);
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.45);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 4px;
+  font-size: 1.1rem;
+}
+
+.muted {
+  margin-top: 0;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.room-actions {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.full {
+  width: 100%;
+}
+
+.join-wrapper {
+  display: flex;
+  gap: 8px;
+}
+
+.join-wrapper input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.join-wrapper input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+.current-room {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #1f2937;
+}
+
+.current-room h3 {
+  margin: 0 0 8px 0;
+}
+
+.label {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #020617;
+}
+
+.status {
+  text-transform: capitalize;
+}
+
+.status-message {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #a5b4fc;
+}
+
+.players-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+.players-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.players-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dashed #111827;
+  font-size: 0.9rem;
+}
+
+.player-email {
+  max-width: 70%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.player-score {
+  font-weight: 500;
+  color: #a5b4fc;
+}
+
+.mt {
+  margin-top: 16px;
+}
+
+/* Buttons shared */
+.primary-btn,
+.secondary-btn,
+.danger-btn,
+.tiny-btn {
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.primary-btn {
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: #020617;
+  font-weight: 600;
+}
+
+.secondary-btn {
+  padding: 7px 12px;
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid #1f2937;
+}
+
+.secondary-btn:hover {
+  background: #111827;
+}
+
+.danger-btn {
+  margin-top: 8px;
+  padding: 7px 12px;
+  background: #b91c1c;
+  color: #f9fafb;
+}
+
+.tiny-btn {
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  background: #020617;
+  border: 1px solid #1f2937;
+  color: #9ca3af;
+}
+
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
